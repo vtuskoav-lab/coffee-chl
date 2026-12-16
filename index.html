@@ -1,57 +1,112 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Coffee CHl</title>
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee CHl</title>
+    <link rel="stylesheet" href="style1.css">
 </head>
 <body>
-<header>
-    <h3>Coffee CHl</h3>
-<nav>
+    <header>
+        <h3>Coffee CHl</h3>
 
-<a href="about.html">About us</a>
-<a href="#menu">Menu</a>
-<a href="#job">Work</a>
-<a href="#map">Location</a>
-</nav>
-</header>
-<section id="about">
- <div class="about-text">
-        <h1>Where Every Cup<br>Tells a Story</h1>
-        <h5>We bring the joy to your everyday morning</h5>
-        <button class="but1">Read more</button>
-        <button class="but2">Visit us</button>
-    </div>
-    <img src="coffee.jpg" alt="A cup of coffee" class="coffee-image">
+        <button class="nav-toggle" type="button" aria-label="Toggle navigation"
+                aria-expanded="false" aria-controls="site-nav" hidden>
+            <span aria-hidden="true">☰</span>
+        </button>
+
+        <nav id="site-nav" aria-label="Main navigation">
+            <a href="about.html">About us</a>
+            <a href="#menu">Menu</a>
+            <a href="#job">Work</a>
+            <a href="#map">Location</a>
+        </nav>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="about-text">
+                <h1>Where Every Cup<br>Tells a Story</h1>
+                <h5>We bring the joy to your everyday morning</h5>
+                <a class="but1" id="but1" href="about.html">Read more</a>
+                <a class="but2" href="#map">Visit us</a>
+            </div>
+            <img src="coffee.jpg" alt="A cup of coffee" class="coffee-image">
+        </section>
+
+        <section class="home-section" id="menu">
+            <h2>Menu</h2>
+            <ul>
+                <li>Freshly brewed coffee</li>
+                <li>Fresh pastries and desserts</li>
+                <li>Drinks with plant-based milk</li>
+            </ul>
+        </section>
+
+        <section class="home-section" id="job">
+            <h2>Work</h2>
+            <p>
+                Interested in working with us? Email
+                <a href="mailto:hello@coffeechl.com">hello@coffeechl.com</a>.
+            </p>
+        </section>
+    </main>
+ <section class="home-section" id="feedback">
+    <h2>Share your experience!</h2>
+
+    <form id="feedback-form">
+        <p>Your name or nickname</p>
+        <input type="text" id="username"
+            name="fi-text-username" required>
+
+        <p>Your rating</p>
+        <select name="fi-text-rating">
+            <option value="5">Excellent</option>
+            <option value="4">Good</option>
+            <option value="3">Average</option>
+            <option value="2">Bad</option>
+            <option value="1">Horrible</option>
+        </select>
+
+        <p>Share your thoughts</p>
+        <textarea id="big-feedback"
+            name="fi-text-feedback"
+            placeholder="Write something..." required></textarea>
+
+        <button id="submit-but" type="submit">Submit</button>
+        <button id="reset-but" type="reset">Reset</button>
+    </form>
 </section>
-<footer>
-    <div class="footer-main">
-        <div class="footer-brand">
-            <h3>Coffee CHl</h3>
-            <p>Good coffee, good mood.</p>
+
+    <footer id="map">
+        <div class="footer-main">
+            <div class="footer-brand">
+                <h3>Coffee CHl</h3>
+                <p>Good coffee, good mood.</p>
+            </div>
+            <div class="footer-contacts">
+                <h4>Contact us</h4>
+                <p>hello@coffeechl.com</p>
+                <p>+48 123 456 789</p>
+            </div>
+            <div class="footer-hours">
+                <h4>Opening hours</h4>
+                <p>Monday – Friday: 8:00 – 20:00</p>
+                <p>Saturday – Sunday: 9:00 – 21:00</p>
+            </div>
+            <div class="footer-location">
+                <h4>Find us</h4>
+                <p>10 Coffee Street</p>
+                <p>Starie Dorogi, Belarus</p>
+            </div>
         </div>
-        <div class="footer-contacts">
-            <h4>Contact us</h4>
-            <p>hello@coffeechl.com</p>
-            <p>+48 123 456 789</p>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Coffee CHl. All rights reserved.</p>
+            <p>Made with love and coffee.</p>
         </div>
-        <div class="footer-hours">
-            <h4>Opening hours</h4>
-            <p>Monday – Friday: 8:00 – 20:00</p>
-            <p>Saturday – Sunday: 9:00 – 21:00</p>
-        </div>
-        <div class="footer-location">
-            <h4>Find us</h4>
-            <p>10 Coffee Street</p>
-            <p>Starie Dorogi, Belarus</p>
-        </div>
-    </div>
-    <div class="footer-bottom">
-        <p>&copy; 2026 Coffee CHl. All rights reserved.</p>
-        <p>Made with love and coffee.</p>
-    </div>
-</footer>
+    </footer>
+
+    <script src="script.js"></script>
 </body>
 </html>
