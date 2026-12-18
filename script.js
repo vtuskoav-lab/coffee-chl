@@ -91,3 +91,17 @@ if (feedbackForm) {
         }
     });
 }
+
+// Lab 10: jQuery — show and hide menu details.
+if (typeof jQuery !== "undefined") {
+    $("#menu-details").hide();
+    $("#menu-toggle").text("Show menu details").attr("aria-expanded", "false").prop("hidden", false);
+
+    $("#menu-toggle").on("click", function() {
+        const open = $(this).attr("aria-expanded") === "true";
+
+        $("#menu-details").stop(true, true).slideToggle(reducedMotion.matches ? 0 : 400);
+        $(this).attr("aria-expanded", String(!open));
+        $(this).text(open ? "Show menu details" : "Hide menu details");
+    });
+}
