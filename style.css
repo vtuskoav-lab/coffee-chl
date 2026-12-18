@@ -402,3 +402,27 @@ footer {
         transition: none;
     }
 }
+/* Keep the navigation readable with the two new links. */
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+header nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+}
+header nav a {
+    margin-left: 0;
+}
+#menu-details {
+    max-width: 600px;
+    padding: 12px 0;
+}
+#menu-toggle[hidden] {
+    display: none;
+}
+
