@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Coffee CHl</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style1.css">
 </head>
 <body>
     <header>
@@ -20,6 +20,8 @@
             <a href="#menu">Menu</a>
             <a href="#job">Work</a>
             <a href="#map">Location</a>
+            <a href="feedback.html">Feedback</a>
+            <a href="labs.html">Labs</a>
         </nav>
     </header>
 
@@ -41,6 +43,14 @@
                 <li>Fresh pastries and desserts</li>
                 <li>Drinks with plant-based milk</li>
             </ul>
+            <button class="but1" id="menu-toggle" type="button"
+                    aria-controls="menu-details" aria-expanded="true" hidden>Hide menu details</button>
+            <div id="menu-details">
+                <h3>Coffee &amp; drinks</h3>
+                <p>Espresso, Americano, Cappuccino, Latte and seasonal drinks.</p>
+                <h3>Something sweet</h3>
+                <p>Fresh croissants, cakes and desserts to enjoy with your coffee.</p>
+            </div>
         </section>
 
         <section class="home-section" id="job">
@@ -51,32 +61,6 @@
             </p>
         </section>
     </main>
- <section class="home-section" id="feedback">
-    <h2>Share your experience!</h2>
-
-    <form id="feedback-form">
-        <p>Your name or nickname</p>
-        <input type="text" id="username"
-            name="fi-text-username" required>
-
-        <p>Your rating</p>
-        <select name="fi-text-rating">
-            <option value="5">Excellent</option>
-            <option value="4">Good</option>
-            <option value="3">Average</option>
-            <option value="2">Bad</option>
-            <option value="1">Horrible</option>
-        </select>
-
-        <p>Share your thoughts</p>
-        <textarea id="big-feedback"
-            name="fi-text-feedback"
-            placeholder="Write something..." required></textarea>
-
-        <button id="submit-but" type="submit">Submit</button>
-        <button id="reset-but" type="reset">Reset</button>
-    </form>
-</section>
 
     <footer id="map">
         <div class="footer-main">
@@ -107,6 +91,7 @@
         </div>
     </footer>
 
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
