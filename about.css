@@ -43,6 +43,17 @@ nav a:hover {
     color: #B7794A;
 }
 
+.nav-toggle {
+    display: none;
+    color: inherit;
+    background: transparent;
+    border: 1px solid currentColor;
+    border-radius: 6px;
+    width: 44px;
+    height: 44px;
+    font-size: 24px;
+    cursor: pointer;
+}
 
 .achievements {
     padding: 80px 7%;
@@ -135,7 +146,6 @@ nav a:hover {
     font-size: 80px;
 }
 
-
 .card-content {
     padding: 30px;
 }
@@ -161,7 +171,6 @@ nav a:hover {
     margin: 0;
 }
 
-
 .achievements-footer {
     max-width: 1440px;
     margin: 45px auto 0;
@@ -186,64 +195,17 @@ nav a:hover {
     color: #F7F1E8;
     border-radius: 30px;
     text-decoration: none;
-    transition: background-color 0.3s;
     transition: 0.3s;
 }
 
 .back-button:hover {
     background-color: #B7794A;
-    transition: 0.3s;
     transform: scale(120%);
 }
 
 .back-button span {
     font-size: 20px;
 }
-
-
-footer {
-    background-color: #3E2723;
-    color: #BCAAA1;
-    text-align: center;
-    padding: 20px;
-    font-size: 12px;
-}
-
-@media (max-width: 768px) {
-    .achievements-container {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        gap: 20px;
-    }
-
-    .achievement-card {
-        width: 100%;
-        flex: none;
-    }
-
-    .card-content {
-        padding: 10px;
-    }
-
-    .card-content h2 {
-        font-size: 14px;
-    }
-
-    .card-content p {
-        font-size: 11px;
-        overflow-wrap: anywhere;
-    }
-
-    .card-visual {
-        height: 100px;
-    }
-
-    .coffee-symbol {
-        font-size: 40px;
-    }
-}
-
 
 .advantages {
     padding: 80px 7%;
@@ -269,8 +231,6 @@ footer {
     line-height: 1.8;
 }
 
-
-
 .advantages-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
@@ -278,7 +238,6 @@ footer {
     max-width: 1440px;
     margin: 0 auto;
 }
-
 
 .advantage-card {
     background-color: #EFE3D3;
@@ -318,19 +277,80 @@ footer {
     margin: 0;
 }
 
-
+footer {
+    background-color: #3E2723;
+    color: #BCAAA1;
+    text-align: center;
+    padding: 20px;
+    font-size: 12px;
+}
 
 @media (max-width: 900px) {
-
     .advantages-grid {
         grid-template-columns: repeat(2, 1fr);
         gap: 20px;
     }
+}
 
+@media (max-width: 768px) {
+    header {
+        gap: 12px;
+    }
+
+    .nav-toggle:not([hidden]) {
+        display: grid;
+        place-items: center;
+    }
+
+    .nav-toggle[aria-expanded="false"]:not([hidden]) + nav {
+        display: none;
+    }
+
+    header nav {
+        flex: 0 0 100%;
+        flex-direction: column;
+        gap: 0;
+    }
+
+    header nav a {
+        display: flex;
+        align-items: center;
+        min-height: 44px;
+    }
+
+    .achievements-container {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .achievement-card {
+        width: 100%;
+        flex: none;
+    }
+
+    .card-content {
+        padding: 10px;
+    }
+
+    .card-content h2 {
+        font-size: 14px;
+    }
+
+    .card-content p {
+        font-size: 11px;
+        overflow-wrap: anywhere;
+    }
+
+    .card-visual {
+        height: 100px;
+    }
+
+    .coffee-symbol {
+        font-size: 40px;
+    }
 }
 
 @media (max-width: 600px) {
-
     .advantages {
         padding: 50px 5%;
     }
@@ -347,5 +367,10 @@ footer {
     .advantage-card {
         padding: 25px;
     }
+}
 
+@media (prefers-reduced-motion: no-preference) {
+    html {
+        scroll-behavior: smooth;
+    }
 }
