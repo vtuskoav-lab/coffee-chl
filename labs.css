@@ -1,0 +1,40 @@
+body {
+    background-color: #F7F1E8;
+    color: #3E2723;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+main { flex: 1; }
+.navbar, footer {
+    background-color: #3E2723;
+    color: #F7F1E8;
+}
+.navbar-brand { letter-spacing: 2px; }
+#labCarousel {
+    background-color: #EFE3D3;
+    max-width: 900px;
+    margin: auto;
+    border-radius: 24px;
+    overflow: hidden;
+}
+.lab-slide {
+    min-height: 380px;
+    padding: 55px 16% 65px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 12px;
+}
+.lab-number { color: #8F5935; font-weight: bold; margin: 0; }
+.lab-slide h2 { font-size: clamp(1.5rem, 4vw, 2.6rem); font-weight: bold; }
+.lab-button { background-color: #8F5935; color: white; border-radius: 30px; padding: 12px 20px; }
+.lab-button:hover, .lab-button:focus { background-color: #3E2723; color: white; }
+.carousel-control-prev-icon, .carousel-control-next-icon { filter: invert(1); }
+.carousel-indicators [data-bs-target] { background-color: #3E2723; }
+@media (max-width: 576px) {
+    .lab-slide { padding: 32px 15% 60px; min-height: 400px; }
+    .carousel-indicators [data-bs-target] { width: 14px; }
+}
